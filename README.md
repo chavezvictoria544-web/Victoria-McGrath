@@ -34,7 +34,7 @@ Aplicación web dinámica e interactiva que consume una API externa mediante AJA
 3. [Typescript](https://github.com/chavezvictoria544-web/practica-typescript)
 Proyecto introductorio desarrollado para practicar TypeScript desde cero. Incluye la configuración de tsconfig.json, el uso de clases, propiedades, métodos y tipos específicos, así como la compilación y ejecución del código para validar su funcionamiento.
 
-4. [Biblioteca Musical] (https://github.com/chavezvictoria544-web/-Conecta-biblioteca-musical-con-API-The-Audio-DB-)
+4. [Biblioteca Musical](https://github.com/chavezvictoria544-web/-Conecta-biblioteca-musical-con-API-The-Audio-DB-)
 Aplicación en React creada como una biblioteca musical básica. El proyecto permite estructurar una interfaz con componentes de clase, JSX e información ficticia de canciones, artistas y detalles musicales. También sirve como base para prácticas posteriores relacionadas con consumo de APIs y funcionalidades dinámicas.
 
 5. [Aplicacion de principios de accesibilidad](https://github.com/chavezvictoria544-web/-Aplicaci-n-de-principios-de-accesibilidad-al-sitio-web-)
